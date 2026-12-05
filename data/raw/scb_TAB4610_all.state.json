@@ -3,8 +3,8 @@
   "{\"Agarkategori\": [\"PrivOovriga\", \"00\", 3], \"ByggAr\": [\"1\", \"00\", 8], \"ContentsCode\": [\"0000013M\", \"0000013N\", 4], \"Hyresuppg\": [\"Ah_kvm\", \"Mh_kvm\", 2], \"Region\": [\"00\", \"0041\", 6], \"Tid\": [\"2016\", \"2026\", 11]}"
  ],
  "rows": 12672,
- "started": "2026-11-23T17:14:10",
- "finished": "2026-11-23T17:14:12",
+ "started": "2026-12-05T14:33:48",
+ "finished": "2026-12-05T14:33:50",
  "updated_at_source": "2026-10-02T06:00:00Z",
  "vintage": "all levels",
  "time_spec": "all",

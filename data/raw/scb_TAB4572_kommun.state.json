@@ -3,8 +3,8 @@
   "{\"ContentsCode\": [\"BO0101A4\", \"BO0101A3\", 2], \"Hustyp\": [\"FLERBO\", \"SMÅHUS\", 2], \"Region\": [\"0114\", \"2584\", 290], \"Tid\": [\"2015K3\", \"2026K3\", 45]}"
  ],
  "rows": 52200,
- "started": "2026-11-23T17:16:25",
- "finished": "2026-11-23T17:16:28",
+ "started": "2026-12-05T14:35:59",
+ "finished": "2026-12-05T14:36:03",
  "updated_at_source": "2026-11-23T07:00:00Z",
  "vintage": "kommun",
  "time_spec": "top(45)",

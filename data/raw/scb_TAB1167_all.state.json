@@ -3,8 +3,8 @@
   "{\"ContentsCode\": [\"BO0501L2\", \"BO0501L5\", 4], \"Region\": [\"00\", \"RIKS8\", 33], \"Tid\": [\"2015K3\", \"2026K3\", 45]}"
  ],
  "rows": 5940,
- "started": "2026-11-23T17:16:15",
- "finished": "2026-11-23T17:16:17",
+ "started": "2026-12-05T14:35:52",
+ "finished": "2026-12-05T14:35:55",
  "updated_at_source": "2026-10-23T06:00:00Z",
  "vintage": "all levels",
  "time_spec": "top(45)",

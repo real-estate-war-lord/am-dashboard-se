@@ -3,8 +3,8 @@
   "{\"AntalRum\": [\"1\", \"00\", 6], \"ContentsCode\": [\"000007GM\", \"000007GL\", 6], \"Hyresattningsmod\": [\"1\", \"99\", 5], \"Region\": [\"00\", \"0041\", 6], \"Tid\": [\"2022\", \"2025\", 4]}"
  ],
  "rows": 4320,
- "started": "2026-11-23T17:14:37",
- "finished": "2026-11-23T17:14:39",
+ "started": "2026-12-05T14:34:05",
+ "finished": "2026-12-05T14:34:07",
  "updated_at_source": "2026-10-02T06:00:00Z",
  "vintage": "all levels",
  "time_spec": "all",

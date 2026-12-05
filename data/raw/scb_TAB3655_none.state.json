@@ -1,11 +1,11 @@
 {
  "done": [
-  "{\"ContentsCode\": [\"BO0501AF\", \"BO0501AI\", 3], \"Region\": [\"00\", \"00\", 1], \"Tid\": [\"2015M11\", \"2026M10\", 132]}"
+  "{\"ContentsCode\": [\"BO0501AF\", \"BO0501AI\", 3], \"Region\": [\"00\", \"00\", 1], \"Tid\": [\"2015M12\", \"2026M11\", 132]}"
  ],
  "rows": 396,
- "started": "2026-11-23T17:16:10",
- "finished": "2026-11-23T17:16:12",
- "updated_at_source": "2026-11-05T07:00:00Z",
+ "started": "2026-12-05T14:35:45",
+ "finished": "2026-12-05T14:35:48",
+ "updated_at_source": "2026-12-03T07:00:00Z",
  "vintage": "",
  "time_spec": "top(132)",
  "note": "småhusbarometern, national, monthly"
